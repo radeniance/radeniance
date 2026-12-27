@@ -13,7 +13,7 @@ I build clean, fast, approachable web applications and explore practical AI-assi
 - **Portfolio & Playground:** [den.my.id](https://den.my.id)
 - **Projects Catalog:** [den.my.id/projects](https://den.my.id/projects)
 - **Contact:** [radeniqbal56@gmail.com](mailto:radeniqbal56@gmail.com)
-- **Connect:** [LinkedIn](https://www.linkedin.com/in/raden-muhammad-iqbal-707125263/) · [Instagram (@radennnjaa)](https://instagram.com/radennnjaa) · [TikTok (@radeniance)](https://www.tiktok.com/@radeniance)
+- **Connect:** [LinkedIn](https://www.linkedin.com/in/radeniance/) · [Instagram (@radennnjaa)](https://instagram.com/radennnjaa) · [TikTok (@radeniance)](https://www.tiktok.com/@radeniance)
 
 ---
 
